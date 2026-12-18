@@ -1,0 +1,48 @@
+# ── Installed libraries / build deps — NEVER commit ──
+presentation/pylib/
+presentation/node_modules/
+node_modules/
+**/node_modules/
+
+# ── Virtual environments & environment secrets ──
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# ── Python caches & test/coverage artifacts ──
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+**/.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# ── Frontend build & Vite caches ──
+frontend/dist/
+frontend/.vite/
+dist/
+
+# ── Runtime logs, audit trails & temporary browser/test artifacts ──
+backend/data/*.jsonl
+*.log
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ── Oversized generated file: 114 MB, over GitHub's 100 MB limit ──
+# Regenerate with: cybersentinel_code/v2/make_eda_report.py
+cybersentinel_code/v2/results/eda_report.html
+
+# ── Live detector output (regenerated each run) ──
+cybersentinel_code/v2/results/alerts.csv
+cybersentinel_code/v2/results/incidents.csv

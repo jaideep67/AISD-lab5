@@ -1,0 +1,2810 @@
+{
+ "LogisticRegression__selected22": {
+  "model": "LogisticRegression",
+  "n_features": 22,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9478,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5477,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0607,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9393,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9319,
+     0.9459
+    ],
+    "recall_scan_mean": 0.99,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9643,
+     0.9973
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.4737,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2582,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0611,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9987,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9389,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9258,
+     0.9498
+    ],
+    "recall_scan_mean": 0.0,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     -0.0,
+     0.0125
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.8989,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.7806,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.189,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9291,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 0.811,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.7342,
+     0.8696
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.78,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.7072,
+     0.8388
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 1.0,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8713,
+     1.0
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.7802,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5858,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0635,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9883,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9365,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9302,
+     0.9424
+    ],
+    "recall_scan_mean": 0.3936,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.3519,
+     0.437
+    ],
+    "recall_slowloris_mean": 0.78,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.7072,
+     0.8388
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 1.0,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8713,
+     1.0
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 38,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 301,
+      "flagged_rate": 0.9934
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 119,
+      "flagged_rate": 0.7933
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 102,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 501,
+      "flagged_rate": 0.996
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 119,
+      "flagged_rate": 0.7933
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   }
+  }
+ },
+ "DecisionTree__selected22": {
+  "model": "DecisionTree",
+  "n_features": 22,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9497,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5666,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.059,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.941,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9338,
+     0.9475
+    ],
+    "recall_scan_mean": 1.0,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9812,
+     1.0
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.4709,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2728,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0669,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9331,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9195,
+     0.9445
+    ],
+    "recall_scan_mean": 0.0,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     -0.0,
+     0.0125
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.8706,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.7344,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.5118,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9954,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 0.4882,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.4029,
+     0.5742
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.9867,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.9527,
+     0.9963
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.7692,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5795,
+     0.8897
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.7785,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.659,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0703,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9993,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9297,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9231,
+     0.9358
+    ],
+    "recall_scan_mean": 0.3976,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.3558,
+     0.441
+    ],
+    "recall_slowloris_mean": 0.9867,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.9527,
+     0.9963
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.7692,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5795,
+     0.8897
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 38,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 303,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 148,
+      "flagged_rate": 0.9867
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 102,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 503,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 148,
+      "flagged_rate": 0.9867
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   }
+  }
+ },
+ "RandomForest__selected22": {
+  "model": "RandomForest",
+  "n_features": 22,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9992,
+    "accuracy_std": 0.0001,
+    "macro_f1_mean": 0.5667,
+    "macro_f1_std": 0.0018,
+    "false_alarm_rate_mean": 0.0003,
+    "false_alarm_rate_std": 0.0002,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9997,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9991,
+     1.0
+    ],
+    "recall_scan_mean": 0.99,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9643,
+     0.9973
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.5034,
+    "accuracy_std": 0.0001,
+    "macro_f1_mean": 0.2634,
+    "macro_f1_std": 0.0007,
+    "false_alarm_rate_mean": 0.0009,
+    "false_alarm_rate_std": 0.0003,
+    "attack_detection_recall_mean": 0.8084,
+    "attack_detection_recall_std": 0.0003,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9991,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9963,
+     0.9999
+    ],
+    "recall_scan_mean": 0.0,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     -0.0,
+     0.0125
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.7766,
+    "accuracy_std": 0.0046,
+    "macro_f1_mean": 0.6285,
+    "macro_f1_std": 0.0141,
+    "false_alarm_rate_mean": 0.0,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.7117,
+    "attack_detection_recall_std": 0.006,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 1.0,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.9706,
+     1.0
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.3067,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.2629,
+     0.4121
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.1538,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.0615,
+     0.3353
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.8131,
+    "accuracy_std": 0.0004,
+    "macro_f1_mean": 0.6254,
+    "macro_f1_std": 0.0138,
+    "false_alarm_rate_mean": 0.0005,
+    "false_alarm_rate_std": 0.0001,
+    "attack_detection_recall_mean": 0.8476,
+    "attack_detection_recall_std": 0.0008,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9995,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9991,
+     1.0
+    ],
+    "recall_scan_mean": 0.3936,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.3519,
+     0.437
+    ],
+    "recall_slowloris_mean": 0.3067,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.2629,
+     0.4121
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.1538,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.0615,
+     0.3353
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 35,
+      "flagged_rate": 0.9211
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 2,
+      "flagged_rate": 0.0066
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 50,
+      "flagged_rate": 0.3333
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 4,
+      "flagged_rate": 0.1538
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 99,
+      "flagged_rate": 0.9706
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 202,
+      "flagged_rate": 0.4016
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 50,
+      "flagged_rate": 0.3333
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 4,
+      "flagged_rate": 0.1538
+     }
+    }
+   }
+  }
+ },
+ "XGBoost__selected22": {
+  "model": "XGBoost",
+  "n_features": 22,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9991,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5663,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0007,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9993,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.998,
+     0.9998
+    ],
+    "recall_scan_mean": 0.995,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9722,
+     0.9991
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.5522,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2948,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0006,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9052,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9994,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9963,
+     0.9999
+    ],
+    "recall_scan_mean": 0.5017,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     0.4457,
+     0.5576
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.9716,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.8188,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0079,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9657,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 0.9921,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.9567,
+     0.9986
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.9533,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.9068,
+     0.9772
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.6923,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5001,
+     0.835
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.8422,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.7966,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0008,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9414,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9992,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9981,
+     0.9997
+    ],
+    "recall_scan_mean": 0.6978,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.6563,
+     0.7363
+    ],
+    "recall_slowloris_mean": 0.9533,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.9068,
+     0.9772
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.6923,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5001,
+     0.835
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 38,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 153,
+      "flagged_rate": 0.505
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 143,
+      "flagged_rate": 0.9533
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 18,
+      "flagged_rate": 0.6923
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 102,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 353,
+      "flagged_rate": 0.7018
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 143,
+      "flagged_rate": 0.9533
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 18,
+      "flagged_rate": 0.6923
+     }
+    }
+   }
+  }
+ },
+ "LogisticRegression__all": {
+  "model": "LogisticRegression",
+  "n_features": 57,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9763,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5639,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0273,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9727,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9676,
+     0.9771
+    ],
+    "recall_scan_mean": 0.99,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9643,
+     0.9973
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.4907,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2597,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0266,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9179,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9734,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9641,
+     0.9803
+    ],
+    "recall_scan_mean": 0.0,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     -0.0,
+     0.0125
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.8972,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.7537,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.126,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9954,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 0.874,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.8051,
+     0.9209
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.72,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.6433,
+     0.7857
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 1.0,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8713,
+     1.0
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.8028,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.6031,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0291,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9532,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9709,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9664,
+     0.9748
+    ],
+    "recall_scan_mean": 0.3936,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.3519,
+     0.437
+    ],
+    "recall_slowloris_mean": 0.72,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.6433,
+     0.7857
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 1.0,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8713,
+     1.0
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 38,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 173,
+      "flagged_rate": 0.571
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 148,
+      "flagged_rate": 0.9867
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 102,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 373,
+      "flagged_rate": 0.7416
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 148,
+      "flagged_rate": 0.9867
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 26,
+      "flagged_rate": 1.0
+     }
+    }
+   }
+  }
+ },
+ "DecisionTree__all": {
+  "model": "DecisionTree",
+  "n_features": 57,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9778,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5649,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0259,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9677,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8381,
+     0.9943
+    ],
+    "recall_normal_mean": 0.9741,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.969,
+     0.9783
+    ],
+    "recall_scan_mean": 1.0,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9812,
+     1.0
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9933,
+     1.0
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.4987,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2622,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0097,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.8092,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8684,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7267,
+     0.9425
+    ],
+    "recall_normal_mean": 0.9903,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.984,
+     0.9941
+    ],
+    "recall_scan_mean": 0.0,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     -0.0,
+     0.0125
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.8677,
+    "accuracy_std": 0.0463,
+    "macro_f1_mean": 0.7454,
+    "macro_f1_std": 0.0437,
+    "false_alarm_rate_mean": 0.0267,
+    "false_alarm_rate_std": 0.0107,
+    "attack_detection_recall_mean": 0.8769,
+    "attack_detection_recall_std": 0.0416,
+    "recall_bruteforce_mean": 0.9697,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8468,
+     0.9946
+    ],
+    "recall_normal_mean": 0.9733,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.9328,
+     0.9919
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.5387,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.5948,
+     0.7432
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.9615,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8111,
+     0.9932
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.8046,
+    "accuracy_std": 0.0029,
+    "macro_f1_mean": 0.6471,
+    "macro_f1_std": 0.0286,
+    "false_alarm_rate_mean": 0.0219,
+    "false_alarm_rate_std": 0.0002,
+    "attack_detection_recall_mean": 0.8737,
+    "attack_detection_recall_std": 0.0064,
+    "recall_bruteforce_mean": 0.9314,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.8651,
+     0.9664
+    ],
+    "recall_normal_mean": 0.9781,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9742,
+     0.9815
+    ],
+    "recall_scan_mean": 0.3976,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.3558,
+     0.441
+    ],
+    "recall_slowloris_mean": 0.5387,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.5948,
+     0.7432
+    ],
+    "recall_synflood_mean": 0.3528,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3317,
+     0.3744
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.9615,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.8111,
+     0.9932
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 38,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 1,
+      "flagged_rate": 0.0033
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 109,
+      "flagged_rate": 0.7267
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 25,
+      "flagged_rate": 0.9615
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 102,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 201,
+      "flagged_rate": 0.3996
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 109,
+      "flagged_rate": 0.7267
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 25,
+      "flagged_rate": 0.9615
+     }
+    }
+   }
+  }
+ },
+ "RandomForest__all": {
+  "model": "RandomForest",
+  "n_features": 57,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9992,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.568,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0002,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9998,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9987,
+     1.0
+    ],
+    "recall_scan_mean": 0.99,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9643,
+     0.9973
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.5989,
+    "accuracy_std": 0.0002,
+    "macro_f1_mean": 0.3237,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0015,
+    "false_alarm_rate_std": 0.0005,
+    "attack_detection_recall_mean": 0.9962,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9985,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9953,
+     0.9996
+    ],
+    "recall_scan_mean": 0.9868,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     0.9666,
+     0.9949
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.8358,
+    "accuracy_std": 0.0074,
+    "macro_f1_mean": 0.7173,
+    "macro_f1_std": 0.0161,
+    "false_alarm_rate_mean": 0.0,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.7881,
+    "attack_detection_recall_std": 0.0096,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 1.0,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.9706,
+     1.0
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.4707,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.408,
+     0.566
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.4923,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.3895,
+     0.7446
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.85,
+    "accuracy_std": 0.0005,
+    "macro_f1_mean": 0.7434,
+    "macro_f1_std": 0.0158,
+    "false_alarm_rate_mean": 0.0005,
+    "false_alarm_rate_std": 0.0001,
+    "attack_detection_recall_mean": 0.965,
+    "attack_detection_recall_std": 0.0015,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9995,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9986,
+     0.9998
+    ],
+    "recall_scan_mean": 0.9881,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.9742,
+     0.9945
+    ],
+    "recall_slowloris_mean": 0.4707,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.408,
+     0.566
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.4923,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.3895,
+     0.7446
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 36,
+      "flagged_rate": 0.9474
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 299,
+      "flagged_rate": 0.9868
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 73,
+      "flagged_rate": 0.4867
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 15,
+      "flagged_rate": 0.5769
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 100,
+      "flagged_rate": 0.9804
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 499,
+      "flagged_rate": 0.992
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 73,
+      "flagged_rate": 0.4867
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 15,
+      "flagged_rate": 0.5769
+     }
+    }
+   }
+  }
+ },
+ "XGBoost__all": {
+  "model": "XGBoost",
+  "n_features": 57,
+  "labels_fixed": 2,
+  "train_rows": 21840,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "classes": [
+   "bruteforce",
+   "normal",
+   "scan",
+   "slowloris",
+   "synflood",
+   "udpflood",
+   "webattack"
+  ],
+  "flow_level": {
+   "round9": {
+    "n": 5309,
+    "seeds": 5,
+    "accuracy_mean": 0.9992,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.5685,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0004,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 1.0,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 31,
+    "recall_bruteforce_ci": [
+     0.8897,
+     1.0
+    ],
+    "recall_normal_mean": 0.9996,
+    "support_normal": 4511,
+    "recall_normal_ci": [
+     0.9984,
+     0.9999
+    ],
+    "recall_scan_mean": 0.995,
+    "support_scan": 200,
+    "recall_scan_ci": [
+     0.9722,
+     0.9991
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.9982,
+    "support_synflood": 567,
+    "recall_synflood_ci": [
+     0.9901,
+     0.9997
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round10": {
+    "n": 3122,
+    "seeds": 5,
+    "accuracy_mean": 0.5999,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.3242,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0006,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9987,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.8947,
+    "support_bruteforce": 38,
+    "recall_bruteforce_ci": [
+     0.7587,
+     0.9583
+    ],
+    "recall_normal_mean": 0.9994,
+    "support_normal": 1539,
+    "recall_normal_ci": [
+     0.9963,
+     0.9999
+    ],
+    "recall_scan_mean": 0.9934,
+    "support_scan": 303,
+    "recall_scan_ci": [
+     0.9763,
+     0.9982
+    ],
+    "recall_slowloris_mean": null,
+    "support_slowloris": 0,
+    "recall_slowloris_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_synflood_mean": 0.0,
+    "support_synflood": 1242,
+    "recall_synflood_ci": [
+     -0.0,
+     0.0031
+    ],
+    "recall_udpflood_mean": null,
+    "support_udpflood": 0,
+    "recall_udpflood_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_webattack_mean": null,
+    "support_webattack": 0,
+    "recall_webattack_ci": [
+     NaN,
+     NaN
+    ]
+   },
+   "round12": {
+    "n": 564,
+    "seeds": 5,
+    "accuracy_mean": 0.9344,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.8009,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9153,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 1.0,
+    "support_bruteforce": 33,
+    "recall_bruteforce_ci": [
+     0.8957,
+     1.0
+    ],
+    "recall_normal_mean": 1.0,
+    "support_normal": 127,
+    "recall_normal_ci": [
+     0.9706,
+     1.0
+    ],
+    "recall_scan_mean": null,
+    "support_scan": 0,
+    "recall_scan_ci": [
+     NaN,
+     NaN
+    ],
+    "recall_slowloris_mean": 0.8,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.7289,
+     0.8562
+    ],
+    "recall_synflood_mean": 1.0,
+    "support_synflood": 110,
+    "recall_synflood_ci": [
+     0.9663,
+     1.0
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.7308,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5392,
+     0.863
+    ]
+   },
+   "combined": {
+    "n": 8995,
+    "seeds": 5,
+    "accuracy_mean": 0.8566,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.8027,
+    "macro_f1_std": 0.0,
+    "false_alarm_rate_mean": 0.0005,
+    "false_alarm_rate_std": 0.0,
+    "attack_detection_recall_mean": 0.9862,
+    "attack_detection_recall_std": 0.0,
+    "recall_bruteforce_mean": 0.9608,
+    "support_bruteforce": 102,
+    "recall_bruteforce_ci": [
+     0.9035,
+     0.9846
+    ],
+    "recall_normal_mean": 0.9995,
+    "support_normal": 6177,
+    "recall_normal_ci": [
+     0.9986,
+     0.9998
+    ],
+    "recall_scan_mean": 0.994,
+    "support_scan": 503,
+    "recall_scan_ci": [
+     0.9826,
+     0.998
+    ],
+    "recall_slowloris_mean": 0.8,
+    "support_slowloris": 150,
+    "recall_slowloris_ci": [
+     0.7289,
+     0.8562
+    ],
+    "recall_synflood_mean": 0.3523,
+    "support_synflood": 1919,
+    "recall_synflood_ci": [
+     0.3312,
+     0.3739
+    ],
+    "recall_udpflood_mean": 1.0,
+    "support_udpflood": 118,
+    "recall_udpflood_ci": [
+     0.9685,
+     1.0
+    ],
+    "recall_webattack_mean": 0.7308,
+    "support_webattack": 26,
+    "recall_webattack_ci": [
+     0.5392,
+     0.863
+    ]
+   }
+  },
+  "incident_level": {
+   "round9": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 31,
+      "flows_flagged": 31,
+      "flagged_rate": 1.0
+     },
+     "scan": {
+      "attacker_flows": 200,
+      "flows_flagged": 200,
+      "flagged_rate": 1.0
+     },
+     "synflood": {
+      "attacker_flows": 567,
+      "flows_flagged": 567,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round10": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 38,
+      "flows_flagged": 37,
+      "flagged_rate": 0.9737
+     },
+     "scan": {
+      "attacker_flows": 303,
+      "flows_flagged": 302,
+      "flagged_rate": 0.9967
+     },
+     "synflood": {
+      "attacker_flows": 1242,
+      "flows_flagged": 1242,
+      "flagged_rate": 1.0
+     }
+    }
+   },
+   "round12": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 33,
+      "flows_flagged": 33,
+      "flagged_rate": 1.0
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 120,
+      "flagged_rate": 0.8
+     },
+     "synflood": {
+      "attacker_flows": 110,
+      "flows_flagged": 110,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 19,
+      "flagged_rate": 0.7308
+     }
+    }
+   },
+   "combined": {
+    "attacker_ip": "10.10.10.1",
+    "attacker_detected": true,
+    "per_attack_type": {
+     "bruteforce": {
+      "attacker_flows": 102,
+      "flows_flagged": 101,
+      "flagged_rate": 0.9902
+     },
+     "scan": {
+      "attacker_flows": 503,
+      "flows_flagged": 502,
+      "flagged_rate": 0.998
+     },
+     "slowloris": {
+      "attacker_flows": 150,
+      "flows_flagged": 120,
+      "flagged_rate": 0.8
+     },
+     "synflood": {
+      "attacker_flows": 1919,
+      "flows_flagged": 1919,
+      "flagged_rate": 1.0
+     },
+     "udpflood": {
+      "attacker_flows": 118,
+      "flows_flagged": 118,
+      "flagged_rate": 1.0
+     },
+     "webattack": {
+      "attacker_flows": 26,
+      "flows_flagged": 19,
+      "flagged_rate": 0.7308
+     }
+    }
+   }
+  }
+ }
+}

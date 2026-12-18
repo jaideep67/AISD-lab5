@@ -1,0 +1,26 @@
+{
+ "labels_fixed_by_cleaning": 0,
+ "train_counts": {
+  "normal": 15294,
+  "synflood": 3007,
+  "scan": 2753,
+  "bruteforce": 260
+ },
+ "imbalance_vs_normal": {
+  "normal": 1.0,
+  "synflood": 5.1,
+  "scan": 5.6,
+  "bruteforce": 58.8
+ },
+ "test_unseen_counts": {
+  "normal": 6050,
+  "synflood": 1809,
+  "scan": 503,
+  "bruteforce": 69
+ },
+ "caveats": [
+  "bruteforce has only 69 test flows -> per-class recall has a wide confidence interval",
+  "normal:bruteforce imbalance is 59:1 in training; handled with class_weight='balanced'",
+  "feature selection and k-choice use TRAIN rounds only (validation = round 8); test_unseen (rounds 9,10) is untouched until final evaluation"
+ ]
+}
